@@ -93,8 +93,8 @@ This project demonstrates how a simple **LDR + transistor** setup can automate o
 ---
 
 ## 👥 Contributors  
-✨ **Samiksha Chavan**  
-✨ **Nandini Yedelli**
+✨ [**Samiksha Chavan**](https://github.com/samiksha-1203)  
+✨ [**Nandini Yedelli**](https://github.com/NandiniYedelli)
 
 ---
 
