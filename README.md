@@ -1,10 +1,13 @@
 <!-- Beautiful Header -->
-<h1 align="center">🌙 Automatic Street Lights System</h1>
+<h1>🌙 Automatic Street Lights System</h1>
 
-<p align="center">
-An elegant and energy-efficient system that <b>turns ON automatically at night</b> and <b>OFF during daylight</b> using an LDR-based sensing circuit.  
-<br>Designed for simple automation, low cost, and real impact. ✨
+<p>
+An energy-efficient <b>automatic street light system</b> that switches 
+<b>ON during low light</b> and <b>OFF during daylight</b> using an 
+<b>LDR-based sensing circuit</b>.  
+This project focuses on reducing power wastage and removing the need for manual control.
 </p>
+
 
 ---
 
@@ -41,6 +44,13 @@ An elegant and energy-efficient system that <b>turns ON automatically at night</
 - LED/Street Light ON  
 
 A complete automatic light control system using sensor-based switching.
+
+---
+
+## 📐 Circuit Diagram  
+<p align="center">
+  <img width="250" src="https://github.com/user-attachments/assets/62521bb2-1d2b-4371-9b54-9c49f53855ca" />
+</p>
 
 ---
 
